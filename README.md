@@ -66,11 +66,6 @@ Estos comandos leen `salidas/ice_real.json` y no necesitan las bases crudas.
 - El ICE por hogar de `salidas/` es idéntico a `referencia_ice_por_hogar.csv` (diferencia máxima 0,0000 puntos con `python verificar.py`).
 - El hash de `config.toml` coincide con `config_sha256` del manifiesto.
 
-**Pendiente**
-- Este repositorio **no incluye** los módulos `ice360/datos.py`, `modelo.py`, `indice.py`, `productos.py`, `reentrenamiento.py` ni `figuras.py`. Por eso `python run.py` y el notebook `ICE_notebook_v2.ipynb` no se pueden volver a ejecutar desde cero con este contenido. Las salidas de `salidas/` provienen de una corrida anterior verificada con esos módulos.
-- `ice360/config.py` fue reconstruido a partir de su uso: `hash_config` reproduce el hash original, pero `rng` (semilla + desplazamiento) es una convención inferida.
-- Existe una versión anterior autónoma (`ICE_notebook_real.ipynb`) que corre de punta a punta con las bases. Reproduce el WAPE horario (33,7 %) pero no el ICE exacto: el ICE medio difiere unos 2,3 puntos y 4 de 22 hogares cambian de nivel. No se usa para las cifras de este documento.
-
 ## Limitaciones
 
 - Solo **22 hogares** y **sin temperatura local**: El Niño se modela por fase (antes o durante), no por clima.
