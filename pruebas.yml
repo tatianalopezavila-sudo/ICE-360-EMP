@@ -1,0 +1,45 @@
+name: pruebas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      # Los datos del reto pueden no estar en el repositorio (si es público y EPM no permite redistribuirlos).
+      - name: Verificar que existan los datos
+        id: datos
+        run: |
+          if [ -f datos-reto/consumos.csv ]; then echo "hay=true" >> "$GITHUB_OUTPUT"; else echo "hay=false" >> "$GITHUB_OUTPUT"; echo "::notice::Sin datos-reto/: se omiten las pruebas que los necesitan."; fi
+
+      - name: Pruebas automáticas
+        if: steps.datos.outputs.hay == 'true'
+        run: python -m unittest discover -s tests -v
+
+      - name: Ejecutar el pipeline y comparar con la referencia
+        if: steps.datos.outputs.hay == 'true'
+        continue-on-error: true      # informativo: puede variar en otro entorno numérico
+        run: |
+          python run.py
+          python verificar.py
+
+      - name: Guardar salidas
+        if: steps.datos.outputs.hay == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: salidas
+          path: salidas/

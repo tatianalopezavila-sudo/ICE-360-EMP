@@ -1,0 +1,8 @@
+# Versiones exactas con las que se verificó el proyecto (Python 3.12). Úselas para replicar al pie de la letra.
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+python-dateutil==2.9.0.post0
+joblib>=1.4

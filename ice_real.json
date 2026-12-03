@@ -1,0 +1,1336 @@
+{
+ "hogares": [
+  {
+   "t": "H08",
+   "ice": 68.0,
+   "lo": 64.2,
+   "hi": 70.8,
+   "nivel": "Resiliente",
+   "estable": 1.0,
+   "estado": "confirmado",
+   "c": [
+    66.0,
+    93.0,
+    80.0,
+    7.0,
+    60.0
+   ],
+   "u": [
+    38.3,
+    15.2,
+    16.5,
+    22.6,
+    7.4
+   ],
+   "kwh_dia": 3.66,
+   "pico_ratio": 0.94,
+   "base_share": 39.7,
+   "R": 6.2,
+   "pf": 0.991,
+   "solar": false,
+   "salud_pago": 54.0,
+   "mora_max": 0,
+   "rec": "MANTENER",
+   "rec2": "SOLAR",
+   "score": 46.0,
+   "razon": "sin señal fuerte para un producto: mantener y monitorear",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 0.0
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H14",
+   "ice": 62.3,
+   "lo": 58.2,
+   "hi": 65.5,
+   "nivel": "Resiliente",
+   "estable": 0.97,
+   "estado": "confirmado",
+   "c": [
+    30.0,
+    61.0,
+    84.0,
+    75.0,
+    84.0
+   ],
+   "u": [
+    51.3,
+    15.2,
+    6.5,
+    18.3,
+    8.7
+   ],
+   "kwh_dia": 6.21,
+   "pico_ratio": 1.21,
+   "base_share": 48.0,
+   "R": 6.3,
+   "pf": 0.997,
+   "solar": false,
+   "salud_pago": 61.0,
+   "mora_max": 83,
+   "rec": "EFICIENCIA",
+   "rec2": "SOLAR_COMUNITARIA",
+   "score": 73.0,
+   "razon": "carga permanente de 48 % del consumo (mediana del portafolio 44 %) y 6.2 kWh/día",
+   "imp": {
+    "kwh_anio": 336.9,
+    "kw_punta": 0.0,
+    "cop_anio": 257313.9
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H02",
+   "ice": 61.2,
+   "lo": 56.3,
+   "hi": 68.1,
+   "nivel": "Resiliente",
+   "estable": 0.93,
+   "estado": "confirmado",
+   "c": [
+    75.0,
+    98.0,
+    20.0,
+    61.0,
+    27.0
+   ],
+   "u": [
+    38.7,
+    42.6,
+    3.0,
+    9.5,
+    6.3
+   ],
+   "kwh_dia": 3.45,
+   "pico_ratio": 0.89,
+   "base_share": 38.5,
+   "R": -3.5,
+   "pf": 0.826,
+   "solar": false,
+   "salud_pago": 5.0,
+   "mora_max": 180,
+   "rec": "PREPAGO",
+   "rec2": "EPM_A_TU_PUERTA",
+   "score": 95.0,
+   "razon": "180 días máx. de mora y atraso medio de 52 días en el pago",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 0.0
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H12",
+   "ice": 59.6,
+   "lo": 52.6,
+   "hi": 65.0,
+   "nivel": "Resiliente",
+   "estable": 0.68,
+   "estado": "en transición",
+   "c": [
+    89.0,
+    43.0,
+    61.0,
+    11.0,
+    66.0
+   ],
+   "u": [
+    28.4,
+    15.3,
+    11.6,
+    32.4,
+    12.2
+   ],
+   "kwh_dia": 5.08,
+   "pico_ratio": 1.26,
+   "base_share": 28.1,
+   "R": 2.9,
+   "pf": 0.996,
+   "solar": false,
+   "salud_pago": 66.0,
+   "mora_max": 0,
+   "rec": "SOLAR",
+   "rec2": "SOLAR_BATERIAS",
+   "score": 75.0,
+   "razon": "43 % de su energía se consume entre 9 a. m. y 5 p. m. (2.2 kWh/día) y no tiene autogeneración",
+   "imp": {
+    "kwh_anio": 563.6,
+    "kw_punta": 0.0,
+    "cop_anio": 430364.6
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H22",
+   "ice": 57.6,
+   "lo": 50.3,
+   "hi": 61.8,
+   "nivel": "Resiliente",
+   "estable": 0.37,
+   "estado": "en transición",
+   "c": [
+    43.0,
+    75.0,
+    70.0,
+    66.0,
+    39.0
+   ],
+   "u": [
+    44.3,
+    12.2,
+    6.1,
+    28.4,
+    9.1
+   ],
+   "kwh_dia": 6.57,
+   "pico_ratio": 1.16,
+   "base_share": 46.9,
+   "R": 4.3,
+   "pf": 0.933,
+   "solar": false,
+   "salud_pago": 7.0,
+   "mora_max": 180,
+   "rec": "PREPAGO",
+   "rec2": "SOLAR",
+   "score": 93.0,
+   "razon": "180 días máx. de mora y atraso medio de 44 días en el pago",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 0.0
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H21",
+   "ice": 55.2,
+   "lo": 50.9,
+   "hi": 60.4,
+   "nivel": "Adaptable",
+   "estable": 0.61,
+   "estado": "en transición",
+   "c": [
+    57.0,
+    52.0,
+    66.0,
+    43.0,
+    55.0
+   ],
+   "u": [
+    40.4,
+    10.7,
+    7.1,
+    31.4,
+    10.3
+   ],
+   "kwh_dia": 7.39,
+   "pico_ratio": 1.25,
+   "base_share": 41.4,
+   "R": 4.1,
+   "pf": 0.972,
+   "solar": false,
+   "salud_pago": 74.0,
+   "mora_max": 150,
+   "rec": "SOLAR",
+   "rec2": "EFICIENCIA",
+   "score": 95.0,
+   "razon": "46 % de su energía se consume entre 9 a. m. y 5 p. m. (3.4 kWh/día) y no tiene autogeneración",
+   "imp": {
+    "kwh_anio": 862.6,
+    "kw_punta": 0.0,
+    "cop_anio": 658728.9
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H15",
+   "ice": 55.1,
+   "lo": 45.2,
+   "hi": 57.2,
+   "nivel": "Adaptable",
+   "estable": 0.72,
+   "estado": "en transición",
+   "c": [
+    98.0,
+    2.0,
+    89.0,
+    25.0,
+    55.0
+   ],
+   "u": [
+    6.6,
+    44.4,
+    15.7,
+    11.9,
+    21.4
+   ],
+   "kwh_dia": 3.52,
+   "pico_ratio": 1.79,
+   "base_share": 7.9,
+   "R": 8.5,
+   "pf": 1.0,
+   "solar": true,
+   "salud_pago": 22.0,
+   "mora_max": 453,
+   "rec": "SOLAR_BATERIAS",
+   "rec2": "PREPAGO",
+   "score": 100.0,
+   "razon": "ya inyecta energía a la red y concentra 1.8 veces el promedio en la punta",
+   "imp": {
+    "kwh_anio": 158.9,
+    "kw_punta": 0.1,
+    "cop_anio": 121319.0
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H20",
+   "ice": 53.9,
+   "lo": 47.5,
+   "hi": 58.2,
+   "nivel": "Adaptable",
+   "estable": 0.65,
+   "estado": "en transición",
+   "c": [
+    48.0,
+    84.0,
+    52.0,
+    16.0,
+    43.0
+   ],
+   "u": [
+    45.6,
+    11.3,
+    12.5,
+    23.1,
+    7.5
+   ],
+   "kwh_dia": 6.95,
+   "pico_ratio": 1.09,
+   "base_share": 45.9,
+   "R": 0.8,
+   "pf": 0.886,
+   "solar": false,
+   "salud_pago": 48.0,
+   "mora_max": 207,
+   "rec": "SOLAR",
+   "rec2": "EPM_A_TU_PUERTA",
+   "score": 78.0,
+   "razon": "39 % de su energía se consume entre 9 a. m. y 5 p. m. (2.7 kWh/día) y no tiene autogeneración",
+   "imp": {
+    "kwh_anio": 691.3,
+    "kw_punta": 0.0,
+    "cop_anio": 527934.5
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H07",
+   "ice": 51.8,
+   "lo": 49.5,
+   "hi": 55.9,
+   "nivel": "Adaptable",
+   "estable": 0.81,
+   "estado": "confirmado",
+   "c": [
+    80.0,
+    11.0,
+    98.0,
+    20.0,
+    46.0
+   ],
+   "u": [
+    36.9,
+    17.7,
+    8.1,
+    22.7,
+    14.7
+   ],
+   "kwh_dia": 3.6,
+   "pico_ratio": 1.53,
+   "base_share": 38.2,
+   "R": 33.0,
+   "pf": 0.979,
+   "solar": false,
+   "salud_pago": 55.0,
+   "mora_max": 0,
+   "rec": "EPM_A_TU_PUERTA",
+   "rec2": "SOLAR_COMUNITARIA",
+   "score": 68.0,
+   "razon": "factor de potencia 0.98, reactiva facturada $66,558/año; cambio brusco de consumo o días atípicos",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 46590.7
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H01",
+   "ice": 51.8,
+   "lo": 45.4,
+   "hi": 61.0,
+   "nivel": "Adaptable",
+   "estable": 0.27,
+   "estado": "en transición",
+   "c": [
+    2.0,
+    80.0,
+    34.0,
+    98.0,
+    73.0
+   ],
+   "u": [
+    69.2,
+    8.8,
+    6.8,
+    9.9,
+    5.4
+   ],
+   "kwh_dia": 2.31,
+   "pico_ratio": 1.13,
+   "base_share": 69.3,
+   "R": -1.9,
+   "pf": 0.984,
+   "solar": false,
+   "salud_pago": 47.0,
+   "mora_max": 119,
+   "rec": "EFICIENCIA",
+   "rec2": "SOLAR_COMUNITARIA",
+   "score": 62.0,
+   "razon": "carga permanente de 69 % del consumo (mediana del portafolio 44 %) y 2.3 kWh/día",
+   "imp": {
+    "kwh_anio": 22.4,
+    "kw_punta": 0.0,
+    "cop_anio": 17130.3
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H13",
+   "ice": 51.5,
+   "lo": 44.8,
+   "hi": 55.9,
+   "nivel": "Adaptable",
+   "estable": 0.34,
+   "estado": "en transición",
+   "c": [
+    93.0,
+    25.0,
+    43.0,
+    2.0,
+    63.0
+   ],
+   "u": [
+    22.0,
+    23.6,
+    11.9,
+    26.9,
+    15.6
+   ],
+   "kwh_dia": 6.03,
+   "pico_ratio": 1.49,
+   "base_share": 22.7,
+   "R": -0.9,
+   "pf": 0.994,
+   "solar": false,
+   "salud_pago": 50.0,
+   "mora_max": 0,
+   "rec": "SOLAR_COMUNITARIA",
+   "rec2": "PREPAGO",
+   "score": 62.0,
+   "razon": "mueve 0.3 kWh/día por encima del promedio en la punta, previsibilidad 2/100 y solo 30 % de su consumo en horas de sol",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 0.0
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H04",
+   "ice": 50.5,
+   "lo": 45.7,
+   "hi": 55.6,
+   "nivel": "Vulnerable",
+   "estable": 0.55,
+   "estado": "en transición",
+   "c": [
+    61.0,
+    48.0,
+    39.0,
+    93.0,
+    27.0
+   ],
+   "u": [
+    39.8,
+    17.2,
+    7.4,
+    24.9,
+    10.7
+   ],
+   "kwh_dia": 4.08,
+   "pico_ratio": 1.26,
+   "base_share": 39.7,
+   "R": -1.1,
+   "pf": 0.852,
+   "solar": false,
+   "salud_pago": 55.0,
+   "mora_max": 0,
+   "rec": "EPM_A_TU_PUERTA",
+   "rec2": "SOLAR",
+   "score": 81.0,
+   "razon": "factor de potencia 0.85, reactiva facturada $230,839/año",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 161587.3
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H03",
+   "ice": 50.4,
+   "lo": 45.5,
+   "hi": 57.2,
+   "nivel": "Vulnerable",
+   "estable": 0.44,
+   "estado": "en transición",
+   "c": [
+    84.0,
+    20.0,
+    30.0,
+    34.0,
+    70.0
+   ],
+   "u": [
+    32.1,
+    12.5,
+    4.2,
+    36.3,
+    14.9
+   ],
+   "kwh_dia": 3.88,
+   "pico_ratio": 1.5,
+   "base_share": 32.2,
+   "R": -2.8,
+   "pf": 0.994,
+   "solar": false,
+   "salud_pago": 45.0,
+   "mora_max": 150,
+   "rec": "SOLAR_BATERIAS",
+   "rec2": "SOLAR",
+   "score": 73.0,
+   "razon": "consumo diurno de 1.8 kWh/día y punta 1.5 veces el promedio",
+   "imp": {
+    "kwh_anio": 609.6,
+    "kw_punta": 0.2,
+    "cop_anio": 465526.8
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H10",
+   "ice": 49.6,
+   "lo": 43.8,
+   "hi": 54.2,
+   "nivel": "Vulnerable",
+   "estable": 0.69,
+   "estado": "en transición",
+   "c": [
+    70.0,
+    16.0,
+    75.0,
+    52.0,
+    43.0
+   ],
+   "u": [
+    37.8,
+    16.0,
+    6.9,
+    24.9,
+    14.3
+   ],
+   "kwh_dia": 5.25,
+   "pico_ratio": 1.52,
+   "base_share": 38.8,
+   "R": 4.6,
+   "pf": 0.882,
+   "solar": false,
+   "salud_pago": 67.0,
+   "mora_max": 0,
+   "rec": "EPM_A_TU_PUERTA",
+   "rec2": "SOLAR_COMUNITARIA",
+   "score": 70.0,
+   "razon": "factor de potencia 0.88, reactiva facturada $144,509/año",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 101156.2
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H06",
+   "ice": 45.7,
+   "lo": 37.7,
+   "hi": 52.9,
+   "nivel": "Vulnerable",
+   "estable": 0.75,
+   "estado": "en transición",
+   "c": [
+    34.0,
+    30.0,
+    57.0,
+    89.0,
+    52.0
+   ],
+   "u": [
+    46.9,
+    25.0,
+    2.2,
+    14.2,
+    11.7
+   ],
+   "kwh_dia": 4.51,
+   "pico_ratio": 1.39,
+   "base_share": 47.4,
+   "R": 2.1,
+   "pf": 0.981,
+   "solar": false,
+   "salud_pago": 30.0,
+   "mora_max": 122,
+   "rec": "SOLAR_COMUNITARIA",
+   "rec2": "PREPAGO",
+   "score": 82.0,
+   "razon": "mueve 0.2 kWh/día por encima del promedio en la punta, previsibilidad 89/100 y solo 28 % de su consumo en horas de sol",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 0.0
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H18",
+   "ice": 42.3,
+   "lo": 38.7,
+   "hi": 46.4,
+   "nivel": "Vulnerable",
+   "estable": 0.83,
+   "estado": "confirmado",
+   "c": [
+    39.0,
+    57.0,
+    11.0,
+    48.0,
+    51.0
+   ],
+   "u": [
+    44.0,
+    15.2,
+    4.7,
+    26.0,
+    10.0
+   ],
+   "kwh_dia": 6.29,
+   "pico_ratio": 1.22,
+   "base_share": 47.2,
+   "R": -8.8,
+   "pf": 0.907,
+   "solar": false,
+   "salud_pago": 72.0,
+   "mora_max": 0,
+   "rec": "SOLAR",
+   "rec2": "EFICIENCIA",
+   "score": 77.0,
+   "razon": "40 % de su energía se consume entre 9 a. m. y 5 p. m. (2.4 kWh/día) y no tiene autogeneración",
+   "imp": {
+    "kwh_anio": 617.9,
+    "kw_punta": 0.0,
+    "cop_anio": 471873.6
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H09",
+   "ice": 41.0,
+   "lo": 38.9,
+   "hi": 47.3,
+   "nivel": "Vulnerable",
+   "estable": 0.65,
+   "estado": "en transición",
+   "c": [
+    16.0,
+    89.0,
+    16.0,
+    30.0,
+    39.0
+   ],
+   "u": [
+    46.2,
+    12.5,
+    5.8,
+    28.2,
+    7.3
+   ],
+   "kwh_dia": 7.09,
+   "pico_ratio": 1.0,
+   "base_share": 52.7,
+   "R": -4.2,
+   "pf": 0.879,
+   "solar": false,
+   "salud_pago": 52.0,
+   "mora_max": 59,
+   "rec": "SOLAR",
+   "rec2": "EFICIENCIA",
+   "score": 91.0,
+   "razon": "45 % de su energía se consume entre 9 a. m. y 5 p. m. (3.0 kWh/día) y no tiene autogeneración",
+   "imp": {
+    "kwh_anio": 755.7,
+    "kw_punta": 0.0,
+    "cop_anio": 577099.6
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H05",
+   "ice": 40.4,
+   "lo": 35.1,
+   "hi": 46.9,
+   "nivel": "Crítico",
+   "estable": 0.45,
+   "estado": "en transición",
+   "c": [
+    11.0,
+    66.0,
+    48.0,
+    84.0,
+    17.0
+   ],
+   "u": [
+    64.5,
+    10.1,
+    6.5,
+    12.4,
+    6.6
+   ],
+   "kwh_dia": 3.8,
+   "pico_ratio": 1.17,
+   "base_share": 63.3,
+   "R": 0.4,
+   "pf": 0.859,
+   "solar": false,
+   "salud_pago": 69.0,
+   "mora_max": 150,
+   "rec": "EPM_A_TU_PUERTA",
+   "rec2": "EFICIENCIA",
+   "score": 88.0,
+   "razon": "factor de potencia 0.86, reactiva facturada $153,778/año",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 107644.3
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H17",
+   "ice": 40.0,
+   "lo": 38.2,
+   "hi": 46.3,
+   "nivel": "Crítico",
+   "estable": 0.34,
+   "estado": "en transición",
+   "c": [
+    52.0,
+    34.0,
+    7.0,
+    39.0,
+    60.0
+   ],
+   "u": [
+    42.0,
+    20.6,
+    5.2,
+    21.1,
+    11.1
+   ],
+   "kwh_dia": 4.57,
+   "pico_ratio": 1.3,
+   "base_share": 42.6,
+   "R": -9.7,
+   "pf": 0.999,
+   "solar": false,
+   "salud_pago": 54.0,
+   "mora_max": 0,
+   "rec": "MANTENER",
+   "rec2": "EFICIENCIA",
+   "score": 52.0,
+   "razon": "sin señal fuerte para un producto: mantener y monitorear",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 0.0
+   },
+   "alerta_tecnica": false
+  },
+  {
+   "t": "H11",
+   "ice": 39.1,
+   "lo": 33.7,
+   "hi": 43.6,
+   "nivel": "Crítico",
+   "estable": 0.69,
+   "estado": "en transición",
+   "c": [
+    20.0,
+    7.0,
+    93.0,
+    57.0,
+    54.0
+   ],
+   "u": [
+    50.8,
+    10.1,
+    4.4,
+    21.1,
+    13.6
+   ],
+   "kwh_dia": 4.93,
+   "pico_ratio": 1.57,
+   "base_share": 52.4,
+   "R": 11.6,
+   "pf": 0.91,
+   "solar": false,
+   "salud_pago": 50.0,
+   "mora_max": 0,
+   "rec": "EFICIENCIA",
+   "rec2": "SOLAR_COMUNITARIA",
+   "score": 71.0,
+   "razon": "carga permanente de 52 % del consumo (mediana del portafolio 44 %) y 4.9 kWh/día",
+   "imp": {
+    "kwh_anio": 205.0,
+    "kw_punta": 0.0,
+    "cop_anio": 156543.1
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H19",
+   "ice": 38.3,
+   "lo": 35.2,
+   "hi": 47.0,
+   "nivel": "Crítico",
+   "estable": 0.61,
+   "estado": "en transición",
+   "c": [
+    7.0,
+    70.0,
+    25.0,
+    70.0,
+    33.0
+   ],
+   "u": [
+    63.3,
+    13.3,
+    3.7,
+    13.1,
+    6.6
+   ],
+   "kwh_dia": 7.84,
+   "pico_ratio": 1.17,
+   "base_share": 64.5,
+   "R": -3.2,
+   "pf": 0.866,
+   "solar": false,
+   "salud_pago": 38.0,
+   "mora_max": 122,
+   "rec": "EFICIENCIA",
+   "rec2": "EPM_A_TU_PUERTA",
+   "score": 97.0,
+   "razon": "carga permanente de 64 % del consumo (mediana del portafolio 44 %) y 7.8 kWh/día",
+   "imp": {
+    "kwh_anio": 622.3,
+    "kw_punta": 0.1,
+    "cop_anio": 475229.9
+   },
+   "alerta_tecnica": true
+  },
+  {
+   "t": "H16",
+   "ice": 34.5,
+   "lo": 32.5,
+   "hi": 40.4,
+   "nivel": "Crítico",
+   "estable": 0.95,
+   "estado": "confirmado",
+   "c": [
+    25.0,
+    39.0,
+    2.0,
+    80.0,
+    45.0
+   ],
+   "u": [
+    51.2,
+    23.4,
+    5.6,
+    10.5,
+    9.3
+   ],
+   "kwh_dia": 3.95,
+   "pico_ratio": 1.27,
+   "base_share": 51.6,
+   "R": -18.4,
+   "pf": 0.971,
+   "solar": false,
+   "salud_pago": 28.0,
+   "mora_max": 0,
+   "rec": "PREPAGO",
+   "rec2": "SOLAR_COMUNITARIA",
+   "score": 72.0,
+   "razon": "0 días máx. de mora y atraso medio de 39 días en el pago",
+   "imp": {
+    "kwh_anio": 0.0,
+    "kw_punta": 0.0,
+    "cop_anio": 0.0
+   },
+   "alerta_tecnica": false
+  }
+ ],
+ "cortes": [
+  40.5,
+  51.0,
+  57.1
+ ],
+ "pesos": {
+  "experto": [
+   0.25,
+   0.25,
+   0.2,
+   0.1,
+   0.2
+  ],
+  "confiabilidad": [
+   0.99,
+   0.96,
+   0.75,
+   0.95,
+   0.89
+  ],
+  "final": [
+   0.272,
+   0.265,
+   0.164,
+   0.104,
+   0.195
+  ]
+ },
+ "productos": {
+  "EFICIENCIA": {
+   "nombre": "Eficiencia energética (diagnóstico energético profundo)",
+   "que_es": "Visita técnica que identifica dónde se pierde energía en el hogar y qué cambiar para consumir menos."
+  },
+  "SOLAR": {
+   "nombre": "Solar",
+   "que_es": "Paneles en el techo para que el hogar genere su propia energía."
+  },
+  "SOLAR_COMUNITARIA": {
+   "nombre": "Solar comunitaria (VPP)",
+   "que_es": "Participar en una planta solar virtual o en programas de respuesta de la demanda, sin instalar nada en casa."
+  },
+  "SOLAR_BATERIAS": {
+   "nombre": "Solar + Baterías",
+   "que_es": "Paneles con almacenamiento para usar la energía generada en otros momentos del día."
+  },
+  "EPM_A_TU_PUERTA": {
+   "nombre": "EPM a tu puerta",
+   "que_es": "Servicios técnicos para el hogar: instalación, reparación y mantenimiento de electro y gasodomésticos; reparación de redes internas de agua, gas y energía; y asistencias contra imprevistos 24/7 por suscripción."
+  },
+  "PREPAGO": {
+   "nombre": "Energía prepago",
+   "que_es": "Pagar la energía por adelantado y controlar el gasto."
+  }
+ },
+ "impacto": {
+  "tabla": [
+   {
+    "adopción": "10 %",
+    "hogares": 10000,
+    "GWh_bajo": 1.21,
+    "GWh": 2.06,
+    "GWh_alto": 2.98,
+    "MW_punta_bajo": 0.09,
+    "MW_punta": 0.24,
+    "MW_punta_alto": 0.39,
+    "millones_COP_anio": 2080.02
+   },
+   {
+    "adopción": "30 %",
+    "hogares": 30000,
+    "GWh_bajo": 3.63,
+    "GWh": 6.19,
+    "GWh_alto": 8.93,
+    "MW_punta_bajo": 0.28,
+    "MW_punta": 0.71,
+    "MW_punta_alto": 1.17,
+    "millones_COP_anio": 6240.06
+   },
+   {
+    "adopción": "50 %",
+    "hogares": 50000,
+    "GWh_bajo": 6.05,
+    "GWh": 10.31,
+    "GWh_alto": 14.88,
+    "MW_punta_bajo": 0.47,
+    "MW_punta": 1.18,
+    "MW_punta_alto": 1.96,
+    "millones_COP_anio": 10400.1
+   }
+  ],
+  "por_producto": [
+   {
+    "rec": "EFICIENCIA",
+    "hogares": 4,
+    "kwh_anio_hogar": 296.67,
+    "kw_punta_hogar": 0.03,
+    "cop_anio_hogar": 226554.29
+   },
+   {
+    "rec": "EPM_A_TU_PUERTA",
+    "hogares": 4,
+    "kwh_anio_hogar": 0.0,
+    "kw_punta_hogar": 0.0,
+    "cop_anio_hogar": 104244.62
+   },
+   {
+    "rec": "MANTENER",
+    "hogares": 2,
+    "kwh_anio_hogar": 0.0,
+    "kw_punta_hogar": 0.0,
+    "cop_anio_hogar": 0.0
+   },
+   {
+    "rec": "PREPAGO",
+    "hogares": 3,
+    "kwh_anio_hogar": 0.0,
+    "kw_punta_hogar": 0.0,
+    "cop_anio_hogar": 0.0
+   },
+   {
+    "rec": "SOLAR",
+    "hogares": 5,
+    "kwh_anio_hogar": 698.22,
+    "kw_punta_hogar": 0.0,
+    "cop_anio_hogar": 533200.24
+   },
+   {
+    "rec": "SOLAR_BATERIAS",
+    "hogares": 2,
+    "kwh_anio_hogar": 384.23,
+    "kw_punta_hogar": 0.15,
+    "cop_anio_hogar": 293422.88
+   },
+   {
+    "rec": "SOLAR_COMUNITARIA",
+    "hogares": 2,
+    "kwh_anio_hogar": 0.0,
+    "kw_punta_hogar": 0.04,
+    "cop_anio_hogar": 0.0
+   }
+  ],
+  "supuestos": {
+   "ATT_EF": 0.5,
+   "AUTOC": 0.7,
+   "BAT_FRAC": 0.6,
+   "SHIFT": 0.15,
+   "ATT_REAC": 0.7,
+   "N_PORT": 100000,
+   "MESES_EP": 10
+  },
+  "kw_punta_por_hogar": 0.256,
+  "pct_kw_punta_reducido": 9.2,
+  "pct_kwh_reducido": 13.4,
+  "kwh_hogar_episodio": 206.3
+ },
+ "validacion": {
+  "confiabilidad": {
+   "spearman_mitades": 0.85,
+   "spearman_brown": 0.92,
+   "por_componente": {
+    "C1": 0.99,
+    "C2": 0.96,
+    "C3": 0.75,
+    "C4": 0.95,
+    "C5": 0.89
+   }
+  },
+  "sensibilidad": {
+   "C1": 27.3,
+   "C2": 27.3,
+   "C3": 9.1,
+   "C4": 18.2,
+   "C5": 18.2
+  },
+  "kendall_min": {
+   "C1": 0.89,
+   "C2": 0.85,
+   "C3": 0.93,
+   "C4": 0.96,
+   "C5": 0.94
+  },
+  "ic": {
+   "ancho_medio": 10.4,
+   "hogares_confirmados": 6
+  },
+  "observado": {
+   "yoy_media_geom_pct": -0.4,
+   "yoy_mediana_pct": -3.1,
+   "ic90_pct": [
+    -7.0,
+    6.2
+   ],
+   "n": 15,
+   "R_mediana_pct": 0.6,
+   "R_ic90": [
+    -9.6,
+    11.4
+   ],
+   "delta_punta_pp": -0.8,
+   "delta_punta_p_wilcoxon": 0.046
+  },
+  "conciliacion": {
+   "n": 284,
+   "mediana_razon": 1.019,
+   "pct_dentro_15": 87.7,
+   "corr": 0.946
+  },
+  "modelo": {
+   "elegido": "completo_poisson",
+   "wape_horario": 33.7,
+   "wape_ref_mejor": 36.03,
+   "wape_diario": 12.49,
+   "mape_punta_portafolio": 8.25,
+   "n_test": 56505,
+   "cobertura_intervalo_80": 77.7
+  },
+  "deriva": {
+   "wape_neutro": 33.78,
+   "wape_nino": 34.57
+  },
+  "icevspago": {
+   "rho": 0.03,
+   "p": 0.89
+  },
+  "estacional": {
+   "S": 0.997,
+   "ic90": [
+    0.992,
+    1.022
+   ],
+   "n_hogares": 15
+  },
+  "seleccion_modelo": [
+   {
+    "candidato": "completo_poisson",
+    "WAPE_%": 33.36,
+    "pliegue_1_%": 33.95,
+    "pliegue_2_%": 33.44,
+    "pliegue_3_%": 32.68
+   },
+   {
+    "candidato": "completo",
+    "WAPE_%": 33.46,
+    "pliegue_1_%": 34.06,
+    "pliegue_2_%": 33.55,
+    "pliegue_3_%": 32.78
+   },
+   {
+    "candidato": "festivo",
+    "WAPE_%": 33.81,
+    "pliegue_1_%": 34.53,
+    "pliegue_2_%": 33.97,
+    "pliegue_3_%": 32.94
+   },
+   {
+    "candidato": "base",
+    "WAPE_%": 33.81,
+    "pliegue_1_%": 34.55,
+    "pliegue_2_%": 33.95,
+    "pliegue_3_%": 32.93
+   }
+  ]
+ },
+ "auditoria": [
+  {
+   "tema": "Consumos: cobertura",
+   "evidencia": "249,450 lecturas; 0 duplicados; cobertura horaria 100 % en los 22 hogares",
+   "decisión": "Sin huecos que imputar"
+  },
+  {
+   "tema": "Consumos: fechas",
+   "evidencia": "Hay lecturas hasta 2026-09-28, después de la fecha de corte de facturación (2026-09-14)",
+   "decisión": "Se usan las lecturas completas; la facturación solo hasta el corte"
+  },
+  {
+   "tema": "Voltaje",
+   "evidencia": "3 hogares con la fase B siempre en 0 (H15, H18, H20); voltaje A cercano a 240 V",
+   "decisión": "No es falla: son conexiones monofásicas de 240 V. El voltaje se evalúa contra su nominal (120 o 240 V)"
+  },
+  {
+   "tema": "Corriente fase C",
+   "evidencia": "ic y vc valen 0 en las 249,450 lecturas",
+   "decisión": "Variables sin información: se descartan"
+  },
+  {
+   "tema": "Facturas: conceptos",
+   "evidencia": "En el 100 % de las facturas la lista de conceptos aparece repetida 3 veces idéntica",
+   "decisión": "Se toma un solo bloque. Con eso la suma de conceptos cuadra con payment_value (±5 COP) en el 85 % de las facturas; sumarlos tal cual triplicaría el valor"
+  },
+  {
+   "tema": "Facturas: estados",
+   "evidencia": "{'Pagada': 268, 'Pendiente': 50, 'Cancelada': 27}",
+   "decisión": "Para pagos se usan 'Pagada'; las 'Pendiente' alimentan la mora; las 'Cancelada' no cuentan como incumplimiento"
+  },
+  {
+   "tema": "Mora: días",
+   "evidencia": "days = corte − vencimiento en el 100 % de las filas",
+   "decisión": "Consistente con el diccionario"
+  },
+  {
+   "tema": "Puente fecha_pago.csv",
+   "evidencia": "324 facturas con hogar vs. 345 en facturas.csv; el nombre sugiere fechas, pero solo trae id_bill → id_service",
+   "decisión": "Se usa solo para asignar mora a hogares; la fecha de pago viene de facturas.csv"
+  },
+  {
+   "tema": "Mora: concentración",
+   "evidencia": "{'H15': {'count': 14, 'max': 453}, 'H02': {'count': 4, 'max': 180}, 'H21': {'count': 3, 'max': 150}}",
+   "decisión": "H15 concentra la mayoría de facturas vencidas; se analiza aparte (hogar con autogeneración)"
+  },
+  {
+   "tema": "Autogeneración",
+   "evidencia": "Inyección a la red > 0 solo en ['H15']",
+   "decisión": "Hogar con paneles: su consumo diurno no es comparable con el resto"
+  },
+  {
+   "tema": "Anomalía H05",
+   "evidencia": "6 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-10)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H07",
+   "evidencia": "5 días fuera de 0.25–2.5 × su mediana (2025-05-08 a 2025-05-12)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H08",
+   "evidencia": "59 días fuera de 0.25–2.5 × su mediana (2025-05-03 a 2025-07-01)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H09",
+   "evidencia": "6 días fuera de 0.25–2.5 × su mediana (2025-05-03 a 2025-05-08)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H10",
+   "evidencia": "5 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-09)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H11",
+   "evidencia": "43 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2026-09-27)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H12",
+   "evidencia": "10 días fuera de 0.25–2.5 × su mediana (2025-05-08 a 2026-01-06)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H13",
+   "evidencia": "5 días fuera de 0.25–2.5 × su mediana (2025-05-08 a 2025-05-12)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H14",
+   "evidencia": "6 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-10)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H15",
+   "evidencia": "5 días fuera de 0.25–2.5 × su mediana (2025-05-17 a 2025-05-21)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H16",
+   "evidencia": "6 días fuera de 0.25–2.5 × su mediana (2025-05-06 a 2025-05-11)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H17",
+   "evidencia": "6 días fuera de 0.25–2.5 × su mediana (2025-05-03 a 2025-05-08)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H18",
+   "evidencia": "6 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-10)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H20",
+   "evidencia": "5 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-09)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  },
+  {
+   "tema": "Anomalía H21",
+   "evidencia": "6 días fuera de 0.25–2.5 × su mediana (2025-05-06 a 2025-05-11)",
+   "decisión": "Se excluyen del cálculo y se marca el hogar para verificación en terreno"
+  }
+ ],
+ "reentrenamiento": [
+  {
+   "ventana": "2026-06-12 a 2026-07-11",
+   "WAPE_%": 34.33,
+   "sesgo_%": 0.46,
+   "PSI": 0.01,
+   "disparadores": "evento_climatico",
+   "WAPE_retador_%": 34.29,
+   "accion": "retador rechazado"
+  },
+  {
+   "ventana": "2026-07-12 a 2026-08-11",
+   "WAPE_%": 33.07,
+   "sesgo_%": -0.17,
+   "PSI": 0.018,
+   "disparadores": "-",
+   "WAPE_retador_%": null,
+   "accion": "sin cambios"
+  },
+  {
+   "ventana": "2026-08-12 a 2026-09-11",
+   "WAPE_%": 33.96,
+   "sesgo_%": 0.68,
+   "PSI": 0.013,
+   "disparadores": "-",
+   "WAPE_retador_%": null,
+   "accion": "sin cambios"
+  },
+  {
+   "ventana": "2026-09-12 a 2026-09-28",
+   "WAPE_%": 33.28,
+   "sesgo_%": -0.49,
+   "PSI": 0.014,
+   "disparadores": "-",
+   "WAPE_retador_%": null,
+   "accion": "sin cambios"
+  }
+ ],
+ "tarifa": 763.7,
+ "version": "2.0.0"
+}

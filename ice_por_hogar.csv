@@ -1,0 +1,23 @@
+id_service,C1,C2,C3,C4,C5,ICE,nivel,ice_lo,ice_hi,estabilidad,nivel_estado,rec,score,razon,salud_pago
+H01,2.273,79.545,34.091,97.727,73.485,51.782,Adaptable,45.386,61.014,0.267,en transición,EFICIENCIA,61.818,carga permanente de 69 % del consumo (mediana del portafolio 44 %) y 2.3 kWh/día,46.818
+H02,75.0,97.727,20.455,61.364,26.515,61.187,Resiliente,56.286,68.106,0.927,confirmado,PREPAGO,94.545,180 días máx. de mora y atraso medio de 52 días en el pago,5.455
+H03,84.091,20.455,29.545,34.091,70.455,50.401,Vulnerable,45.532,57.164,0.44,en transición,SOLAR_BATERIAS,72.727,consumo diurno de 1.8 kWh/día y punta 1.5 veces el promedio,45.455
+H04,61.364,47.727,38.636,93.182,26.515,50.549,Vulnerable,45.722,55.566,0.553,en transición,EPM_A_TU_PUERTA,81.439,"factor de potencia 0.85, reactiva facturada $230,839/año",54.773
+H05,11.364,65.909,47.727,84.091,16.667,40.403,Crítico,35.096,46.927,0.453,en transición,EPM_A_TU_PUERTA,88.333,"factor de potencia 0.86, reactiva facturada $153,778/año",69.091
+H06,34.091,29.545,56.818,88.636,51.515,45.705,Vulnerable,37.67,52.88,0.747,en transición,SOLAR_COMUNITARIA,81.591,"mueve 0.2 kWh/día por encima del promedio en la punta, previsibilidad 89/100 y solo 28 % de su consumo en horas de sol",29.773
+H07,79.545,11.364,97.727,20.455,46.212,51.831,Adaptable,49.473,55.937,0.813,confirmado,EPM_A_TU_PUERTA,67.652,"factor de potencia 0.98, reactiva facturada $66,558/año; cambio brusco de consumo o días atípicos",54.773
+H08,65.909,93.182,79.545,6.818,59.848,68.032,Resiliente,64.239,70.813,1.0,confirmado,MANTENER,45.682,sin señal fuerte para un producto: mantener y monitorear,54.318
+H09,15.909,88.636,15.909,29.545,38.636,41.013,Vulnerable,38.888,47.348,0.653,en transición,SOLAR,90.909,45 % de su energía se consume entre 9 a. m. y 5 p. m. (3.0 kWh/día) y no tiene autogeneración,52.273
+H10,70.455,15.909,75.0,52.273,43.182,49.554,Vulnerable,43.801,54.207,0.693,en transición,EPM_A_TU_PUERTA,69.773,"factor de potencia 0.88, reactiva facturada $144,509/año",67.045
+H11,20.455,6.818,93.182,56.818,53.788,39.085,Crítico,33.722,43.599,0.687,en transición,EFICIENCIA,70.909,carga permanente de 52 % del consumo (mediana del portafolio 44 %) y 4.9 kWh/día,49.773
+H12,88.636,43.182,61.364,11.364,65.909,59.633,Resiliente,52.615,64.986,0.68,en transición,SOLAR,75.455,43 % de su energía se consume entre 9 a. m. y 5 p. m. (2.2 kWh/día) y no tiene autogeneración,66.136
+H13,93.182,25.0,43.182,2.273,62.879,51.526,Adaptable,44.802,55.884,0.34,en transición,SOLAR_COMUNITARIA,61.591,"mueve 0.3 kWh/día por encima del promedio en la punta, previsibilidad 2/100 y solo 30 % de su consumo en horas de sol",49.773
+H14,29.545,61.364,84.091,75.0,84.091,62.299,Resiliente,58.204,65.497,0.967,confirmado,EFICIENCIA,72.727,carga permanente de 48 % del consumo (mediana del portafolio 44 %) y 6.2 kWh/día,61.364
+H15,97.727,2.273,88.636,25.0,55.303,55.115,Adaptable,45.176,57.223,0.72,en transición,SOLAR_BATERIAS,100.0,ya inyecta energía a la red y concentra 1.8 veces el promedio en la punta,22.045
+H16,25.0,38.636,2.273,79.545,45.455,34.542,Crítico,32.539,40.447,0.953,confirmado,PREPAGO,71.818,0 días máx. de mora y atraso medio de 39 días en el pago,28.182
+H17,52.273,34.091,6.818,38.636,59.848,40.035,Crítico,38.205,46.299,0.34,en transición,MANTENER,52.045,sin señal fuerte para un producto: mantener y monitorear,53.864
+H18,38.636,56.818,11.364,47.727,50.758,42.273,Vulnerable,38.731,46.42,0.827,confirmado,SOLAR,77.273,40 % de su energía se consume entre 9 a. m. y 5 p. m. (2.4 kWh/día) y no tiene autogeneración,72.5
+H19,6.818,70.455,25.0,70.455,32.576,38.309,Crítico,35.217,47.013,0.607,en transición,EFICIENCIA,97.273,carga permanente de 64 % del consumo (mediana del portafolio 44 %) y 7.8 kWh/día,37.5
+H20,47.727,84.091,52.273,15.909,43.182,53.901,Adaptable,47.487,58.164,0.647,en transición,SOLAR,78.182,39 % de su energía se consume entre 9 a. m. y 5 p. m. (2.7 kWh/día) y no tiene autogeneración,48.182
+H21,56.818,52.273,65.909,43.182,54.545,55.245,Adaptable,50.929,60.431,0.607,en transición,SOLAR,95.455,46 % de su energía se consume entre 9 a. m. y 5 p. m. (3.4 kWh/día) y no tiene autogeneración,73.636
+H22,43.182,75.0,70.455,65.909,38.636,57.578,Resiliente,50.291,61.802,0.373,en transición,PREPAGO,92.727,180 días máx. de mora y atraso medio de 44 días en el pago,7.273

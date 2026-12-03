@@ -1,0 +1,30 @@
+{
+ "version": "2.0.0",
+ "semilla": 7,
+ "config_sha256": "5ade7c29a7344d265191e4f3b41e17194a697fe9bad28f08e6cb281e907604d1",
+ "entradas_sha256": {
+  "consumos.csv": "524292bdf5093ea88f562b4f11535bc69cd6a07896aa37e75b16f506e55e9970",
+  "cuentas.csv": "31354088ecbf622c616cf489278110be2e0dbeb816ed747e1040267443a00f02",
+  "dias_mora.csv": "48fefb162427da2593f12a5f594a534408f738ca5257b2e40c0d80a38c15a57c",
+  "facturas.csv": "69feabd8dbcf615d23c6dd4d6c3d3ad41e3fc840e4aa88807bd399a7577eaf74",
+  "fecha_pago.csv": "836b4e9cd2df13e0040d7b9ae1f89bbec30b32b04bd8ee890800b8b9fbf67fa8",
+  "portafolio.csv": "9eb28651a8c27009cbc589c819cc50e9712996a88a43b1095419fa37ac5aaff9"
+ },
+ "salidas_sha256": {
+  "auditoria_calidad.csv": "6c7850f53bff243b741224cbbf53f689784bf2ad4fb8c621500d2e6334ee7238",
+  "ice_por_hogar.csv": "1b18ca109a6d3066f3c0dba6ec776d93c2ffb0dd6b592707580b48dc90e5da78",
+  "ice_real.json": "2da9f9c4f767926cb4a3e002db2974e19328a739fa7683e6f8e7fab5e4207bb2",
+  "impacto_escenarios.csv": "99fd2457fff82e818d50d66399adbe6d2d320c6a3b71294915e64f293419d272",
+  "referencia_congelada.json": "915bca4ee80341dbb3e4dac5e5ac87c6a30778bc0dae4ad46a3b890e6c83f24d",
+  "tarjeta_modelo.json": "d5c6584107312330b43962cbbd5f9b3a59bb2bb3a6599983ab3edc9ff760ea2c"
+ },
+ "entorno": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "so": "Linux"
+ }
+}

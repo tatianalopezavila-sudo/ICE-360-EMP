@@ -1,0 +1,58 @@
+{
+ "modelo": "HistGradientBoostingRegressor (completo_poisson)",
+ "version": "2.0.0",
+ "uso_previsto": "Estimar la demanda horaria esperada de un hogar para medir su previsibilidad (C4) y detectar deriva. No se usa para sancionar hogares.",
+ "datos_entrenamiento": "Medidores AMI de 22 hogares hasta 2026-06-01",
+ "validacion": "Origen móvil con 3 pliegues temporales; prueba única en El Niño",
+ "seleccion": [
+  {
+   "candidato": "completo_poisson",
+   "WAPE_%": 33.36,
+   "pliegue_1_%": 33.95,
+   "pliegue_2_%": 33.44,
+   "pliegue_3_%": 32.68
+  },
+  {
+   "candidato": "completo",
+   "WAPE_%": 33.46,
+   "pliegue_1_%": 34.06,
+   "pliegue_2_%": 33.55,
+   "pliegue_3_%": 32.78
+  },
+  {
+   "candidato": "festivo",
+   "WAPE_%": 33.81,
+   "pliegue_1_%": 34.53,
+   "pliegue_2_%": 33.97,
+   "pliegue_3_%": 32.94
+  },
+  {
+   "candidato": "base",
+   "WAPE_%": 33.81,
+   "pliegue_1_%": 34.55,
+   "pliegue_2_%": 33.95,
+   "pliegue_3_%": 32.93
+  }
+ ],
+ "metricas_test": {
+  "elegido": "completo_poisson",
+  "wape_horario": 33.7,
+  "wape_ref_mejor": 36.03,
+  "wape_diario": 12.49,
+  "mape_punta_portafolio": 8.25,
+  "n_test": 56505,
+  "cobertura_intervalo_80": 77.7
+ },
+ "deriva": {
+  "wape_neutro": 33.78,
+  "wape_nino": 34.57
+ },
+ "limitaciones": [
+  "22 hogares",
+  "Sin temperatura local",
+  "El error horario individual es alto por ruido propio de cada hogar",
+  "Las cifras de impacto dependen de supuestos"
+ ],
+ "semilla": 7,
+ "config_sha256": "5ade7c29a7344d265191e4f3b41e17194a697fe9bad28f08e6cb281e907604d1"
+}

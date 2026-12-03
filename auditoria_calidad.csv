@@ -1,0 +1,26 @@
+tema,evidencia,decisión
+Consumos: cobertura,"249,450 lecturas; 0 duplicados; cobertura horaria 100 % en los 22 hogares",Sin huecos que imputar
+Consumos: fechas,"Hay lecturas hasta 2026-09-28, después de la fecha de corte de facturación (2026-09-14)",Se usan las lecturas completas; la facturación solo hasta el corte
+Voltaje,"3 hogares con la fase B siempre en 0 (H15, H18, H20); voltaje A cercano a 240 V",No es falla: son conexiones monofásicas de 240 V. El voltaje se evalúa contra su nominal (120 o 240 V)
+Corriente fase C,"ic y vc valen 0 en las 249,450 lecturas",Variables sin información: se descartan
+Facturas: conceptos,En el 100 % de las facturas la lista de conceptos aparece repetida 3 veces idéntica,Se toma un solo bloque. Con eso la suma de conceptos cuadra con payment_value (±5 COP) en el 85 % de las facturas; sumarlos tal cual triplicaría el valor
+Facturas: estados,"{'Pagada': 268, 'Pendiente': 50, 'Cancelada': 27}",Para pagos se usan 'Pagada'; las 'Pendiente' alimentan la mora; las 'Cancelada' no cuentan como incumplimiento
+Mora: días,days = corte − vencimiento en el 100 % de las filas,Consistente con el diccionario
+Puente fecha_pago.csv,"324 facturas con hogar vs. 345 en facturas.csv; el nombre sugiere fechas, pero solo trae id_bill → id_service",Se usa solo para asignar mora a hogares; la fecha de pago viene de facturas.csv
+Mora: concentración,"{'H15': {'count': 14, 'max': 453}, 'H02': {'count': 4, 'max': 180}, 'H21': {'count': 3, 'max': 150}}",H15 concentra la mayoría de facturas vencidas; se analiza aparte (hogar con autogeneración)
+Autogeneración,Inyección a la red > 0 solo en ['H15'],Hogar con paneles: su consumo diurno no es comparable con el resto
+Anomalía H05,6 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-10),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H07,5 días fuera de 0.25–2.5 × su mediana (2025-05-08 a 2025-05-12),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H08,59 días fuera de 0.25–2.5 × su mediana (2025-05-03 a 2025-07-01),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H09,6 días fuera de 0.25–2.5 × su mediana (2025-05-03 a 2025-05-08),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H10,5 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-09),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H11,43 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2026-09-27),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H12,10 días fuera de 0.25–2.5 × su mediana (2025-05-08 a 2026-01-06),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H13,5 días fuera de 0.25–2.5 × su mediana (2025-05-08 a 2025-05-12),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H14,6 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-10),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H15,5 días fuera de 0.25–2.5 × su mediana (2025-05-17 a 2025-05-21),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H16,6 días fuera de 0.25–2.5 × su mediana (2025-05-06 a 2025-05-11),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H17,6 días fuera de 0.25–2.5 × su mediana (2025-05-03 a 2025-05-08),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H18,6 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-10),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H20,5 días fuera de 0.25–2.5 × su mediana (2025-04-05 a 2025-04-09),Se excluyen del cálculo y se marca el hogar para verificación en terreno
+Anomalía H21,6 días fuera de 0.25–2.5 × su mediana (2025-05-06 a 2025-05-11),Se excluyen del cálculo y se marca el hogar para verificación en terreno

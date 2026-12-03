@@ -1,0 +1,56 @@
+# Configuración única del ICE-360. Todo lo que cambia entre corridas, países o episodios está aquí.
+[general]
+version = "2.0.0"
+semilla = 7
+corte_facturacion = "2026-09-14"      # fecha de extracción de facturas y mora (diccionario de datos)
+inicio_el_nino = "2026-06-11"         # declaración de El Niño por NOAA (CPC)
+horas_punta = [18, 19, 20]            # 6–9 p. m.
+tarifa_cop_kwh = "observada"          # "observada" (de las facturas) o un número
+
+[rutas]
+datos = "datos-reto"
+salidas = "salidas"
+
+[ventanas]
+base = ["2025-12-01", "2026-05-31"]
+el_nino = ["2026-06-12", "2026-09-28"]
+anio_previo = ["2025-06-12", "2025-09-28"]
+entrenamiento_hasta = "2026-06-01"
+
+[anomalias]
+bajo = 0.25                            # día < 25 % de la mediana base del hogar
+alto = 2.5                             # día > 2,5 × la mediana base
+
+[modelo]
+pliegues = ["2026-03-01", "2026-04-01", "2026-05-01", "2026-06-01"]   # cortes consecutivos de la validación temporal
+candidatos = ["base", "festivo", "completo", "completo_poisson"]
+max_iter = 300
+tasa = 0.06
+cuantiles = [0.1, 0.9]
+
+[indice]
+pesos_experto = [0.25, 0.25, 0.20, 0.10, 0.20]    # C1..C5
+cortes_percentiles = [0.20, 0.50, 0.80]
+recorte_media = 0.10                   # media recortada para la respuesta a El Niño (C3)
+n_bootstrap = 150
+estabilidad_minima = 0.80
+
+[productos]
+umbral_recomendacion = 55
+
+[impacto]
+att_ef = 0.5
+autoc = 0.7
+bat_frac = 0.6
+shift = 0.15
+att_reac = 0.7
+n_portafolio = 100000
+meses_episodio = 10
+adopcion = [0.10, 0.30, 0.50]
+
+[reentrenamiento]
+ventanas = [["2026-06-12", "2026-07-11"], ["2026-07-12", "2026-08-11"], ["2026-08-12", "2026-09-11"], ["2026-09-12", "2026-09-28"]]
+psi_umbral = 0.2
+error_factor = 1.2
+mejora_minima = 0.01                    # el retador debe mejorar el error al menos 1 % (relativo) para promoverse
+dias_entrenamiento = 365
