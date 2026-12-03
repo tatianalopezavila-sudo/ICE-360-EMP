@@ -1,4 +1,4 @@
-# ICE-360 v2: Índice de Comportamiento Energético frente a El Niño
+# ICE-360 Índice de Comportamiento Energético frente a El Niño
 Hackatón Innóvate Grupo EPM 2026 · 22 hogares reales · lecturas horarias, facturas, mora y portafolio de productos.
 
 ## Replicar en 6 pasos
